@@ -2,7 +2,7 @@
 title: Experience
 template: cv.html
 aliases: ["/experience/"]
-description: Lead Engineer with 10+ years building and operating Python/Django systems at startup and scale-up companies, spanning backend architecture, data platforms, integrations, open source, and technical leadership.
+description: Senior Software Engineer with 12+ years building and operating Python/Django systems at startup and scale-up companies, spanning backend architecture, data platforms, integrations, open source, and technical leadership.
 ---
 <div class="cv-intro">
   <p class="cv-contact">
@@ -10,7 +10,7 @@ description: Lead Engineer with 10+ years building and operating Python/Django s
     <span class="cv-contact-separator" aria-hidden="true">·</span>
     <a class="external-link" href="https://linkedin.com/in/amureki" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   </p>
-  <p class="cv-summary">Over ten years building and operating Python/Django systems, from startups to mature platforms.</p>
+  <p class="cv-summary">Over twelve years building and operating Python/Django systems, from startups to mature platforms.</p>
 </div>
 
 <section class="cv-section" aria-labelledby="cv-experience">
@@ -18,12 +18,23 @@ description: Lead Engineer with 10+ years building and operating Python/Django s
 
   <article class="cv-entry">
     <header class="cv-entry-header">
-      <h3><a class="external-link" href="https://www.voiio.de/" target="_blank" rel="noopener noreferrer">voiio</a></h3>
-      <p class="cv-date">2021–present</p>
-      <p class="cv-roles">Lead Engineer · July 2024–present<br>Senior Engineer · June 2021–July 2024</p>
+      <h3><a class="external-link" href="https://kraken.tech/" target="_blank" rel="noopener noreferrer">Kraken</a></h3>
+      <p class="cv-date">2026–present</p>
+      <p class="cv-roles">Senior Software Engineer · December 2026–present</p>
     </header>
     <div class="cv-entry-body">
-      <p>Leading engineering for an employee-wellbeing platform used by hundreds of German companies. My work spans reliability, infrastructure, integrations, analytics, and AI.</p>
+      <p>Working in engineering on Kraken, the operating system that energy companies use to run their business.</p>
+    </div>
+  </article>
+
+  <article class="cv-entry">
+    <header class="cv-entry-header">
+      <h3><a class="external-link" href="https://www.voiio.de/" target="_blank" rel="noopener noreferrer">voiio</a></h3>
+      <p class="cv-date">2021–2026</p>
+      <p class="cv-roles">Lead Engineer · July 2024–November 2026<br>Senior Engineer · June 2021–July 2024</p>
+    </header>
+    <div class="cv-entry-body">
+      <p>Led engineering for an employee-wellbeing platform used by hundreds of German companies. My work covered reliability, infrastructure, integrations, analytics, and AI.</p>
       <ul>
         <li>Improved frontend and Django performance, shortened startup and CI feedback loops, and reduced infrastructure costs.</li>
         <li>Reworked analytics with reporting models, scheduled refreshes, and indexing, and moved Metabase to a faster, lower-cost setup.</li>
