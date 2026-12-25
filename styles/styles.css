@@ -1,16 +1,9 @@
+@import "./fonts.css";
 @import "./personal-tokens.css";
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 @import "./cv.css";
 @import "./utility.css";
-
-@font-face {
-  font-family: "Space Grotesk";
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/space-grotesk/space-grotesk-latin-700-normal.woff2") format("woff2");
-}
 
 html {
   color-scheme: light dark;
