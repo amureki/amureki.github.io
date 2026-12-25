@@ -19,8 +19,8 @@ I often opened a model's list with `Cmd+K`, then added the record ID to the URL 
 So I made [django-cmdbar](https://github.com/amureki/django-cmdbar). Now I can type `user#42` and open that record.
 
 <figure>
-  <a href="/images/django-admin-dx/cmdbar-record.png" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Django CmdBar showing user#42 with an option to open record #42.">
-    <img src="/images/django-admin-dx/cmdbar-record.png" alt="Django CmdBar showing user#42 with an option to open record #42." width="2000" height="680" loading="lazy">
+  <a href="/images/django-admin-dx/cmdbar-record.webp" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Django CmdBar showing user#42 with an option to open record #42.">
+    <img src="/images/django-admin-dx/cmdbar-record.webp" alt="Django CmdBar showing user#42 with an option to open record #42." width="2000" height="680" loading="lazy">
   </a>
   <figcaption>Type user#42 to jump straight to that record.</figcaption>
 </figure>
@@ -36,8 +36,8 @@ We also changed the placeholder so people can discover it:
 > Type "/" to search
 
 <figure>
-  <a href="/images/django-admin-dx/search-hint.png" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Demo book list with the search placeholder Type &quot;/&quot; to search.">
-    <img src="/images/django-admin-dx/search-hint.png" alt="Demo book list with the search placeholder Type &quot;/&quot; to search." width="960" height="280" loading="lazy">
+  <a href="/images/django-admin-dx/search-hint.webp" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Demo book list with the search placeholder Type &quot;/&quot; to search.">
+    <img src="/images/django-admin-dx/search-hint.webp" alt="Demo book list with the search placeholder Type &quot;/&quot; to search." width="960" height="280" loading="lazy">
   </a>
   <figcaption>The search field shows the keyboard shortcut.</figcaption>
 </figure>
@@ -55,8 +55,8 @@ So we recently grouped related fields and inlines into tabs, inspired by [django
 It is still the same form with the usual save button, but we spend less time scrolling.
 
 <figure>
-  <a href="/images/django-admin-dx/admin-tabs.png" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Demo book form with Details, Authors, and Reviews tabs and sample data.">
-    <img src="/images/django-admin-dx/admin-tabs.png" alt="Demo book form with Details, Authors, and Reviews tabs and sample data." width="960" height="590" loading="lazy">
+  <a href="/images/django-admin-dx/admin-tabs.webp" target="_blank" rel="noopener" aria-label="Open full screenshot in a new tab: Demo book form with Details, Authors, and Reviews tabs and sample data.">
+    <img src="/images/django-admin-dx/admin-tabs.webp" alt="Demo book form with Details, Authors, and Reviews tabs and sample data." width="960" height="590" loading="lazy">
   </a>
   <figcaption>Related fields are grouped into tabs. Demo form with sample data.</figcaption>
 </figure>
