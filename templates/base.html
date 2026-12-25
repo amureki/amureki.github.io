@@ -10,11 +10,6 @@
   <link rel="preconnect" href="https://t.rsts.me">
   <link rel="preload" href="/fonts/space-grotesk/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/instrument-sans/instrument-sans-v4-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
-
-  <link rel="preload" href="/styles.css" as="style">
-
-  <link rel="stylesheet" href="/styles.css">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
   {% set default_desc = "Senior Software Engineer focused on reliable Django systems and developer tooling." %}
   {% if page and page.description %}
@@ -123,6 +118,9 @@
       }
     {% endif %}
   </script>
+
+  {# Keep after the metadata: link-preview bots may read only the start of the page. #}
+  <style>{{ load_data(path="templates/styles.css", format="plain") | safe }}</style>
 
   <script defer src="/copy-code.js"></script>
   {% block scripts %}{% endblock scripts %}

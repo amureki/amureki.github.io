@@ -5,6 +5,7 @@ dist/
 # zola
 public/
 static/*.css
+templates/*.css
 
 # dependencies
 node_modules/

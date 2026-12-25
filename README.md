@@ -20,10 +20,15 @@ npm install
 
 ## Development
 
-To have a development server running with hot reload, run the following commands:
+To have a development server running with hot reload, compile the CSS first (Zola inlines it and fails without it):
 
 ```bash
 npm run watch
+```
+
+Then, in a second terminal:
+
+```bash
 zola serve
 ```
 
